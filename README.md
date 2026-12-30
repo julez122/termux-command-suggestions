@@ -10,7 +10,7 @@ A Termux script that lets Termux suggest your aliases and functions saved in you
   
 ## Installation
 
-1. Download `command-suggestions.sh`. Keep it in Android's usual Downloads folder.
+1. Download [`command-suggestions.sh`](https://github.com/julez122/termux-command-suggestions/releases/download/1.0.0/command-suggestions.sh) on your phone. Keep it in Android's usual Downloads folder.
 2. If you have not allowed Termux to access your phone's storage, run `termux-setup-storage`.
 3. Open Termux and run
     ```shell
